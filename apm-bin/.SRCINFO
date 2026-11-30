@@ -1,6 +1,6 @@
 pkgbase = apm-bin
 	pkgdesc = Agent Package Manager by Microsoft
-	pkgver = 0.39.1
+	pkgver = 0.39.2
 	pkgrel = 1
 	url = https://github.com/microsoft/apm
 	arch = x86_64
@@ -8,11 +8,11 @@ pkgbase = apm-bin
 	license = MIT
 	provides = apm
 	conflicts = apm
-	source = LICENSE::https://raw.githubusercontent.com/microsoft/apm/v0.39.1/LICENSE
+	source = LICENSE::https://raw.githubusercontent.com/microsoft/apm/v0.39.2/LICENSE
 	sha256sums = 7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322
-	source_x86_64 = apm-linux-x86_64-v0.39.1.tar.gz::https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-x86_64.tar.gz
-	sha256sums_x86_64 = e6ee846e6625d2ed6e29a73273550e65b8482e6598d2ab3c24a9a68dc6678c17
-	source_aarch64 = apm-linux-arm64-v0.39.1.tar.gz::https://github.com/microsoft/apm/releases/download/v0.39.1/apm-linux-arm64.tar.gz
-	sha256sums_aarch64 = 06e142d76368aa4d8b1e933979b8260b16eaa41abbccbb6173d34be51754f429
+	source_x86_64 = apm-linux-x86_64-v0.39.2.tar.gz::https://github.com/microsoft/apm/releases/download/v0.39.2/apm-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 52987cfb93bfccaedb41079572899eb56937c3526e61b8cc4e6c475e5c1114a0
+	source_aarch64 = apm-linux-arm64-v0.39.2.tar.gz::https://github.com/microsoft/apm/releases/download/v0.39.2/apm-linux-arm64.tar.gz
+	sha256sums_aarch64 = 98ad08992e958653480fec2eccb813b56b6282b218b424a63ec9a4b355f9c3f2
 
 pkgname = apm-bin
