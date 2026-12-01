@@ -14,8 +14,8 @@ source_x86_64=("apm-linux-x86_64-v${pkgver}.tar.gz::${_url_base}/apm-linux-x86_6
 source_aarch64=("apm-linux-arm64-v${pkgver}.tar.gz::${_url_base}/apm-linux-arm64.tar.gz")
 source=("LICENSE::https://raw.githubusercontent.com/microsoft/apm/v${pkgver}/LICENSE")
 sha256sums=('7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322')
-sha256sums_x86_64=('52987cfb93bfccaedb41079572899eb56937c3526e61b8cc4e6c475e5c1114a0')
-sha256sums_aarch64=('98ad08992e958653480fec2eccb813b56b6282b218b424a63ec9a4b355f9c3f2')
+sha256sums_x86_64=('845442edf6139b8a6776373d1d8caf269be474272b84bc88cacc04e54553a478')
+sha256sums_aarch64=('82a2846deb1dfde8f1216508caec08bdf065ca4aa68ff8f75a07fd884f11d658')
 
 package() {
     install -d "${pkgdir}/usr/lib/apm"
