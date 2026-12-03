@@ -1,6 +1,6 @@
 pkgbase = forticlient
 	pkgdesc = Fortinet VPN client ZTNA edition
-	pkgver = 8.0.0.0055
+	pkgver = 7.4.9.1939
 	pkgrel = 1
 	url = https://www.forticlient.com
 	arch = x86_64
@@ -17,7 +17,7 @@ pkgbase = forticlient
 	optdepends = qt5-webengine: Webengine-based authentication popup support
 	provides = forticlient
 	options = !strip
-	source = https://repo.fortinet.com/repo/forticlient/8.0/ubuntu/pool/non-free/f/forticlient/forticlient_8.0.0.0055_amd64.deb
-	sha512sums = 29bbec981c29801bef80a4ec546228badeaeea0604bd7034ef49f7cb63e589b5f1cf62a48dc676e62e51257ef46476f79e615e700a3d69a0b2154e111e6e6f95
+	source = https://repo.fortinet.com/repo/forticlient/7.4/ubuntu/pool/non-free/f/forticlient/forticlient_7.4.9.1939_amd64.deb
+	sha512sums = 7be864ad0d7db0407ffa27f8a772367fa748787bcf050704d859923006f48897f835920a9f186f692609f88aec5c717a76b8e40ff67ec68b03d76197a9847938
 
 pkgname = forticlient
