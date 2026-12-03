@@ -4,7 +4,7 @@
 # Contributor: Harms <thotro at lyse dot net>
 # Contributor: dnikoloski <nikoloskid at proton dot me>
 pkgname=forticlient
-pkgver=7.4.8.1904 # renovate: datasource=deb depName=forticlient registryUrl=https://repo.fortinet.com/repo/forticlient/7.4/ubuntu?suite=stable&components=non-free&binaryArch=amd64
+pkgver=7.4.9.1939 # renovate: datasource=deb depName=forticlient registryUrl=https://repo.fortinet.com/repo/forticlient/7.4/ubuntu?suite=stable&components=non-free&binaryArch=amd64
 pkgrel=1
 pkgdesc="Fortinet VPN client ZTNA edition"
 arch=('x86_64')
