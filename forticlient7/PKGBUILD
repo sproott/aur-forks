@@ -16,7 +16,7 @@ depends=('libxss' 'libsecret' 'alsa-lib' 'libnotify' 'gtk3' 'nss' 'libxcrypt-com
 optdepends=('qt5-webengine: Webengine-based authentication popup support')
 options=('!strip')
 source=("https://repo.fortinet.com/repo/forticlient/7.4/ubuntu/pool/non-free/f/${pkgname}/${pkgname}_${pkgver}_amd64.deb")
-sha512sums=('1dca780a91b40f689b16ed0c95d919c2b11e308efa6d14a1bd3e56ad025164d7d6b538f572820829a05dd626325a971b4583a0faacce486cca8a68a97e5a4469')
+sha512sums=('7be864ad0d7db0407ffa27f8a772367fa748787bcf050704d859923006f48897f835920a9f186f692609f88aec5c717a76b8e40ff67ec68b03d76197a9847938')
 package(){
 
 	# Extract package data
