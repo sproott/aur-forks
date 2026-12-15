@@ -2,7 +2,7 @@
 
 pkgname=apm-bin
 pkgdesc="Agent Package Manager by Microsoft"
-pkgver=0.40.2 # renovate: datasource=github-releases depName=microsoft/apm
+pkgver=0.40.3 # renovate: datasource=github-releases depName=microsoft/apm
 pkgrel=1
 arch=('x86_64' 'aarch64')
 url="https://github.com/microsoft/apm"
@@ -14,8 +14,8 @@ source_x86_64=("apm-linux-x86_64-v${pkgver}.tar.gz::${_url_base}/apm-linux-x86_6
 source_aarch64=("apm-linux-arm64-v${pkgver}.tar.gz::${_url_base}/apm-linux-arm64.tar.gz")
 source=("LICENSE::https://raw.githubusercontent.com/microsoft/apm/v${pkgver}/LICENSE")
 sha256sums=('7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322')
-sha256sums_x86_64=('2ed625c0bd0750f1a7e65f13c2999688a5482694f1bc81c92a34c6412a43b05e')
-sha256sums_aarch64=('ae1eaeadffd0909433cca22b7593e3e29bd9e801db1edffab9c8d5c0e9c28e27')
+sha256sums_x86_64=('78e1283ca5636b54bcb37e68105e181f600fa83dcaab713c72dfd30275b6de30')
+sha256sums_aarch64=('0674329698f330c8e0de68ad86b1bf46b23f9750d33941a75611d46da28c8c8f')
 
 package() {
     install -d "${pkgdir}/usr/lib/apm"
